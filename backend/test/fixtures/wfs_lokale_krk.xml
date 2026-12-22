@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding="UTF-8" ?>
+<wfs:FeatureCollection
+   xmlns:ms="http://mapserver.gis.umn.edu/mapserver"
+   xmlns:gml="http://www.opengis.net/gml/3.2"
+   xmlns:wfs="http://www.opengis.net/wfs/2.0"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="http://mapserver.gis.umn.edu/mapserver https://mapy.geoportal.gov.pl/wss/service/rcn?SERVICE=WFS&amp;VERSION=2.0.0&amp;REQUEST=DescribeFeatureType&amp;TYPENAME=ms:lokale&amp;OUTPUTFORMAT=application%2Fgml%2Bxml%3B%20version%3D3.2 http://www.opengis.net/wfs/2.0 http://schemas.opengis.net/wfs/2.0/wfs.xsd http://www.opengis.net/gml/3.2 http://schemas.opengis.net/gml/3.2.1/gml.xsd"
+   timeStamp="2026-12-15T21:42:03" numberMatched="unknown" numberReturned="1">
+    <wfs:member>
+      <ms:lokale gml:id="lokale.70238788">
+        <gml:boundedBy>
+        	<gml:Envelope srsName="urn:ogc:def:crs:EPSG::2180">
+        		<gml:lowerCorner>244824.207095 566957.197930</gml:lowerCorner>
+        		<gml:upperCorner>244824.207095 566957.197930</gml:upperCorner>
+        	</gml:Envelope>
+        </gml:boundedBy>
+        <ms:GEOMETRIA>
+          <gml:Point gml:id="lokale.70238788.1" srsName="urn:ogc:def:crs:EPSG::2180">
+            <gml:pos>244824.207095 566957.197930</gml:pos>
+          </gml:Point>
+        </ms:GEOMETRIA>
+        <ms:gid>70238788</ms:gid>
+        <ms:SERWIS_RCN></ms:SERWIS_RCN>
+        <ms:TERYT>1261</ms:TERYT>
+        <ms:TRAN_PRZESTRZEN_NAZW>PL.PZGiK.4094.RCN</ms:TRAN_PRZESTRZEN_NAZW>
+        <ms:TRAN_LOKALNY_ID_IIP>6128B7E4-D983-D839-E063-0C0A1EACD8D8</ms:TRAN_LOKALNY_ID_IIP>
+        <ms:TRAN_WERSJA_ID gml:id="lokale.70238788.TRAN_WERSJA_ID"><gml:timePosition>2026-11-26T14:59:47Z</gml:timePosition></ms:TRAN_WERSJA_ID>
+        <ms:TRAN_OZNACZENIE_TRANS>6128B7E4D983D839E0630C0A1EACD8D8</ms:TRAN_OZNACZENIE_TRANS>
+        <ms:TRAN_RODZAJ_TRANS>wolnyRynek</ms:TRAN_RODZAJ_TRANS>
+        <ms:TRAN_RODZAJ_RYNKU>rynekWtorny</ms:TRAN_RODZAJ_RYNKU>
+        <ms:TRAN_SPRZEDAJACY>osobaFizyczna</ms:TRAN_SPRZEDAJACY>
+        <ms:TRAN_KUPUJACY>osobaFizyczna</ms:TRAN_KUPUJACY>
+        <ms:TRAN_CENA_BRUTTO>650000</ms:TRAN_CENA_BRUTTO>
+        <ms:TRAN_VAT></ms:TRAN_VAT>
+        <ms:DOK_OZNACZENIE>Rep. A 12934/2026</ms:DOK_OZNACZENIE>
+        <ms:DOK_DATA gml:id="lokale.70238788.DOK_DATA"><gml:timePosition>2026-11-09</gml:timePosition></ms:DOK_DATA>
+        <ms:DOK_TWORCA>NOTARIUSZ ANONIMOWY</ms:DOK_TWORCA>
+        <ms:NIER_RODZAJ>nieruchomoscLokalowa</ms:NIER_RODZAJ>
+        <ms:NIER_PRAWO>wlasnoscLokaluWrazZPrawemZwiazanym</ms:NIER_PRAWO>
+        <ms:NIER_UDZIAL>1/1</ms:NIER_UDZIAL>
+        <ms:NIER_POW_GRUNTU></ms:NIER_POW_GRUNTU>
+        <ms:NIER_OPIS></ms:NIER_OPIS>
+        <ms:NIER_CENA_BRUTTO>650000</ms:NIER_CENA_BRUTTO>
+        <ms:NIER_VAT></ms:NIER_VAT>
+        <ms:LOK_ID_LOKALU>126105_9.0119.57/2.1_BUD.10_LOK</ms:LOK_ID_LOKALU>
+        <ms:LOK_FUNKCJA>mieszkalna</ms:LOK_FUNKCJA>
+        <ms:LOK_LICZBA_IZB>2</ms:LOK_LICZBA_IZB>
+        <ms:LOK_NR_KOND>1</ms:LOK_NR_KOND>
+        <ms:LOK_POW_UZYT>34</ms:LOK_POW_UZYT>
+        <ms:LOK_POW_PRZYN></ms:LOK_POW_PRZYN>
+        <ms:LOK_CENA_BRUTTO>650000</ms:LOK_CENA_BRUTTO>
+        <ms:LOK_VAT></ms:LOK_VAT>
+        <ms:LOK_INFO></ms:LOK_INFO>
+        <ms:LOK_ADRES>MSC:KRAKÓW;UL:SERENO FENN&#39;A;NR_PORZ:5</ms:LOK_ADRES>
+      </ms:lokale>
+    </wfs:member>
+</wfs:FeatureCollection>

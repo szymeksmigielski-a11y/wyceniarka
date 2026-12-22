@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding="UTF-8" ?>
+<wfs:FeatureCollection
+   xmlns:ms="http://mapserver.gis.umn.edu/mapserver"
+   xmlns:gml="http://www.opengis.net/gml/3.2"
+   xmlns:wfs="http://www.opengis.net/wfs/2.0"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="http://mapserver.gis.umn.edu/mapserver https://mapy.geoportal.gov.pl/wss/service/rcn?SERVICE=WFS&amp;VERSION=2.0.0&amp;REQUEST=DescribeFeatureType&amp;TYPENAME=ms:dzialki&amp;OUTPUTFORMAT=application%2Fgml%2Bxml%3B%20version%3D3.2 http://www.opengis.net/wfs/2.0 http://schemas.opengis.net/wfs/2.0/wfs.xsd http://www.opengis.net/gml/3.2 http://schemas.opengis.net/gml/3.2.1/gml.xsd"
+   timeStamp="2026-12-15T21:42:09" numberMatched="unknown" numberReturned="2">
+    <wfs:member>
+      <ms:dzialki gml:id="dzialki.293005548">
+        <gml:boundedBy>
+        	<gml:Envelope srsName="urn:ogc:def:crs:EPSG::2180">
+        		<gml:lowerCorner>243672.895958 567413.175638</gml:lowerCorner>
+        		<gml:upperCorner>243698.179160 567436.769660</gml:upperCorner>
+        	</gml:Envelope>
+        </gml:boundedBy>
+        <ms:GEOMETRIA>
+          <gml:Polygon gml:id="dzialki.293005548.1" srsName="urn:ogc:def:crs:EPSG::2180">
+            <gml:exterior>
+              <gml:LinearRing>
+                <gml:posList srsDimension="2">243680.947991 567413.961809 243698.179160 567416.799613 243697.685297 567421.131626 243697.553192 567421.425081 243697.402272 567421.389132 243697.052947 567423.277958 243697.304035 567423.321223 243697.333643 567423.680329 243696.480103 567430.261344 243696.640478 567430.277046 243695.877496 567435.386048 243695.814424 567436.017560 243695.677410 567436.501094 243695.354692 567436.769660 243694.882218 567436.672339 243694.613651 567436.349620 243694.229923 567436.579831 243689.098707 567436.107363 243689.114675 567435.956977 243672.895958 567434.341720 243675.063170 567417.828306 243675.424149 567417.868629 243675.892588 567413.707249 243675.958335 567413.175638 243680.947991 567413.961809 </gml:posList>
+              </gml:LinearRing>
+            </gml:exterior>
+          </gml:Polygon>
+        </ms:GEOMETRIA>
+        <ms:gid>293005548</ms:gid>
+        <ms:SERWIS_RCN></ms:SERWIS_RCN>
+        <ms:TERYT>1261</ms:TERYT>
+        <ms:TRAN_PRZESTRZEN_NAZW>PL.PZGiK.4094.RCN</ms:TRAN_PRZESTRZEN_NAZW>
+        <ms:TRAN_LOKALNY_ID_IIP>09B3D13B-6C67-DDC3-E063-0C0A1EAC50B3</ms:TRAN_LOKALNY_ID_IIP>
+        <ms:TRAN_WERSJA_ID gml:id="dzialki.293005548.TRAN_WERSJA_ID"><gml:timePosition>2023-11-09T12:36:04Z</gml:timePosition></ms:TRAN_WERSJA_ID>
+        <ms:TRAN_OZNACZENIE_TRANS>09B3D13B6C67DDC3E0630C0A1EAC50B3</ms:TRAN_OZNACZENIE_TRANS>
+        <ms:TRAN_RODZAJ_TRANS>wolnyRynek</ms:TRAN_RODZAJ_TRANS>
+        <ms:TRAN_RODZAJ_RYNKU>rynekWtorny</ms:TRAN_RODZAJ_RYNKU>
+        <ms:TRAN_SPRZEDAJACY>osobaFizyczna</ms:TRAN_SPRZEDAJACY>
+        <ms:TRAN_KUPUJACY>osobaFizyczna</ms:TRAN_KUPUJACY>
+        <ms:TRAN_CENA_BRUTTO>910000</ms:TRAN_CENA_BRUTTO>
+        <ms:TRAN_VAT></ms:TRAN_VAT>
+        <ms:DOK_OZNACZENIE>Rep. A 8840/2023</ms:DOK_OZNACZENIE>
+        <ms:DOK_DATA gml:id="dzialki.293005548.DOK_DATA"><gml:timePosition>2023-09-01</gml:timePosition></ms:DOK_DATA>
+        <ms:DOK_TWORCA>NOTARIUSZ ANONIMOWY</ms:DOK_TWORCA>
+        <ms:NIER_RODZAJ>nieruchomoscLokalowa</ms:NIER_RODZAJ>
+        <ms:NIER_PRAWO>wlasnoscLokaluWrazZPrawemZwiazanym</ms:NIER_PRAWO>
+        <ms:NIER_UDZIAL>1/1</ms:NIER_UDZIAL>
+        <ms:NIER_POW_GRUNTU></ms:NIER_POW_GRUNTU>
+        <ms:NIER_OPIS></ms:NIER_OPIS>
+        <ms:NIER_CENA_BRUTTO></ms:NIER_CENA_BRUTTO>
+        <ms:NIER_VAT></ms:NIER_VAT>
+        <ms:DZI_ID_DZIALKI>126105_9.0003.55</ms:DZI_ID_DZIALKI>
+        <ms:DZI_NR_DZIALKI>55</ms:DZI_NR_DZIALKI>
+        <ms:DZI_PRZEZN_WMPZP></ms:DZI_PRZEZN_WMPZP>
+        <ms:DZI_POW_EWID>0.0463</ms:DZI_POW_EWID>
+        <ms:DZI_SPOSOB_UZYT>gruntyZabudowaneIZurbanizowane</ms:DZI_SPOSOB_UZYT>
+        <ms:DZI_CENA_BRUTTO></ms:DZI_CENA_BRUTTO>
+        <ms:DZI_VAT></ms:DZI_VAT>
+        <ms:DZI_INFO></ms:DZI_INFO>
+        <ms:DZI_ADRES>MSC:KRAKÓW;UL:JÓZEFA SAREGO;NR_PORZ:11|MSC:KRAKÓW;UL:WOJCIECHA BOGUSŁAWSKIEGO;NR_PORZ:1</ms:DZI_ADRES>
+      </ms:dzialki>
+    </wfs:member>
+    <wfs:member>
+      <ms:dzialki gml:id="dzialki.293050808">
+        <gml:boundedBy>
+        	<gml:Envelope srsName="urn:ogc:def:crs:EPSG::2180">
+        		<gml:lowerCorner>243614.747412 567370.239278</gml:lowerCorner>
+        		<gml:upperCorner>243645.027591 567430.643851</gml:upperCorner>
+        	</gml:Envelope>
+        </gml:boundedBy>
+        <ms:GEOMETRIA>
+          <gml:Polygon gml:id="dzialki.293050808.1" srsName="urn:ogc:def:crs:EPSG::2180">
+            <gml:exterior>
+              <gml:LinearRing>
+                <gml:posList srsDimension="2">243614.747412 567428.560382 243616.410619 567414.879672 243617.927189 567406.551393 243619.299905 567396.957319 243619.786127 567390.846010 243620.651626 567383.964760 243621.591792 567376.511670 243622.247999 567371.895391 243622.493584 567370.239278 243623.808431 567370.434016 243629.351645 567370.985431 243635.988587 567371.687518 243638.722727 567372.244150 243645.027591 567372.865151 243644.144098 567378.327279 243644.009395 567379.270622 243643.832231 567380.495024 243642.439595 567391.959107 243641.479354 567399.782630 243640.670319 567406.532406 243640.008302 567406.450156 243637.390969 567430.423535 243637.376872 567430.643851 243631.265294 567430.147639 243631.280728 567429.977274 243620.809307 567429.067921 243620.811179 567429.137851 243614.747412 567428.560382 </gml:posList>
+              </gml:LinearRing>
+            </gml:exterior>
+            <gml:interior>
+              <gml:LinearRing>
+                <gml:posList srsDimension="2">243620.963968 567401.981355 243620.489473 567405.543065 243623.900796 567406.001591 243624.385282 567402.439615 243620.963968 567401.981355 </gml:posList>
+              </gml:LinearRing>
+            </gml:interior>
+          </gml:Polygon>
+        </ms:GEOMETRIA>
+        <ms:gid>293050808</ms:gid>
+        <ms:SERWIS_RCN></ms:SERWIS_RCN>
+        <ms:TERYT>1261</ms:TERYT>
+        <ms:TRAN_PRZESTRZEN_NAZW>PL.PZGiK.4094.RCN</ms:TRAN_PRZESTRZEN_NAZW>
+        <ms:TRAN_LOKALNY_ID_IIP>19FABDA3-203C-0522-E063-0C0A1EACF14B</ms:TRAN_LOKALNY_ID_IIP>
+        <ms:TRAN_WERSJA_ID gml:id="dzialki.293050808.TRAN_WERSJA_ID"><gml:timePosition>2024-06-03T13:44:44Z</gml:timePosition></ms:TRAN_WERSJA_ID>
+        <ms:TRAN_OZNACZENIE_TRANS>19FABDA3203C0522E0630C0A1EACF14B</ms:TRAN_OZNACZENIE_TRANS>
+        <ms:TRAN_RODZAJ_TRANS>wolnyRynek</ms:TRAN_RODZAJ_TRANS>
+        <ms:TRAN_RODZAJ_RYNKU>rynekWtorny</ms:TRAN_RODZAJ_RYNKU>
+        <ms:TRAN_SPRZEDAJACY>osobaPrawna</ms:TRAN_SPRZEDAJACY>
+        <ms:TRAN_KUPUJACY>osobaPrawna</ms:TRAN_KUPUJACY>
+        <ms:TRAN_CENA_BRUTTO>2450000</ms:TRAN_CENA_BRUTTO>
+        <ms:TRAN_VAT></ms:TRAN_VAT>
+        <ms:DOK_OZNACZENIE>Rep. A 6196/2024</ms:DOK_OZNACZENIE>
+        <ms:DOK_DATA gml:id="dzialki.293050808.DOK_DATA"><gml:timePosition>2024-05-16</gml:timePosition></ms:DOK_DATA>
+        <ms:DOK_TWORCA>NOTARIUSZ ANONIMOWY</ms:DOK_TWORCA>
+        <ms:NIER_RODZAJ>nieruchomoscLokalowa</ms:NIER_RODZAJ>
+        <ms:NIER_PRAWO>wlasnoscLokaluWrazZPrawemZwiazanym</ms:NIER_PRAWO>
+        <ms:NIER_UDZIAL>1/1</ms:NIER_UDZIAL>
+        <ms:NIER_POW_GRUNTU></ms:NIER_POW_GRUNTU>
+        <ms:NIER_OPIS></ms:NIER_OPIS>
+        <ms:NIER_CENA_BRUTTO></ms:NIER_CENA_BRUTTO>
+        <ms:NIER_VAT></ms:NIER_VAT>
+        <ms:DZI_ID_DZIALKI>126105_9.0003.59/1</ms:DZI_ID_DZIALKI>
+        <ms:DZI_NR_DZIALKI>59/1</ms:DZI_NR_DZIALKI>
+        <ms:DZI_PRZEZN_WMPZP></ms:DZI_PRZEZN_WMPZP>
+        <ms:DZI_POW_EWID>0.1308</ms:DZI_POW_EWID>
+        <ms:DZI_SPOSOB_UZYT>gruntyZabudowaneIZurbanizowane</ms:DZI_SPOSOB_UZYT>
+        <ms:DZI_CENA_BRUTTO></ms:DZI_CENA_BRUTTO>
+        <ms:DZI_VAT></ms:DZI_VAT>
+        <ms:DZI_INFO></ms:DZI_INFO>
+        <ms:DZI_ADRES>MSC:KRAKÓW;UL:WOJCIECHA BOGUSŁAWSKIEGO;NR_PORZ:7</ms:DZI_ADRES>
+      </ms:dzialki>
+    </wfs:member>
+</wfs:FeatureCollection>

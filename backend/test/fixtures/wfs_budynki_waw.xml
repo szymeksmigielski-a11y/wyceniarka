@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding="UTF-8" ?>
+<wfs:FeatureCollection
+   xmlns:ms="http://mapserver.gis.umn.edu/mapserver"
+   xmlns:gml="http://www.opengis.net/gml/3.2"
+   xmlns:wfs="http://www.opengis.net/wfs/2.0"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="http://mapserver.gis.umn.edu/mapserver https://mapy.geoportal.gov.pl/wss/service/rcn?SERVICE=WFS&amp;VERSION=2.0.0&amp;REQUEST=DescribeFeatureType&amp;TYPENAME=ms:budynki&amp;OUTPUTFORMAT=application%2Fgml%2Bxml%3B%20version%3D3.2 http://www.opengis.net/wfs/2.0 http://schemas.opengis.net/wfs/2.0/wfs.xsd http://www.opengis.net/gml/3.2 http://schemas.opengis.net/gml/3.2.1/gml.xsd"
+   timeStamp="2026-12-15T21:42:04" numberMatched="unknown" numberReturned="2">
+    <wfs:member>
+      <ms:budynki gml:id="budynki.128242889">
+        <gml:boundedBy>
+        	<gml:Envelope srsName="urn:ogc:def:crs:EPSG::2180">
+        		<gml:lowerCorner>487179.156529 637679.769902</gml:lowerCorner>
+        		<gml:upperCorner>487247.660517 637749.860055</gml:upperCorner>
+        	</gml:Envelope>
+        </gml:boundedBy>
+        <ms:GEOMETRIA>
+          <gml:MultiSurface gml:id="budynki.128242889.1" srsName="urn:ogc:def:crs:EPSG::2180">
+            <gml:surfaceMember>
+              <gml:Polygon gml:id="budynki.128242889.2">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:posList srsDimension="2">487185.674283 637746.470668 487187.944313 637745.748009 487189.317816 637749.860055 487189.804404 637749.736623 487229.010199 637736.194441 487228.359078 637734.342433 487234.618211 637732.139665 487235.376488 637733.888716 487235.515828 637733.864869 487247.660517 637729.329646 487246.350153 637726.055851 487244.519458 637720.596440 487241.885782 637721.549136 487234.051769 637701.115592 487236.503928 637700.107907 487233.277015 637691.887067 487232.050384 637692.370924 487227.382566 637679.769902 487216.836708 637683.900991 487211.009727 637686.181828 487206.389945 637687.999343 487189.760064 637694.518362 487192.156823 637700.922138 487192.592622 637700.770109 487192.545295 637701.591407 487196.101081 637700.353259 487196.123886 637700.092632 487208.032283 637696.053929 487208.247362 637696.237990 487211.693509 637695.012868 487211.636375 637694.754448 487214.687520 637693.710228 487214.521361 637693.124821 487219.637448 637691.173605 487223.967369 637702.763965 487221.940189 637703.589919 487230.307621 637725.958720 487225.973201 637727.608360 487224.894928 637724.048160 487185.375664 637738.188989 487185.764840 637739.608232 487183.595009 637740.338125 487185.674283 637746.470668 </gml:posList>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+            </gml:surfaceMember>
+            <gml:surfaceMember>
+              <gml:Polygon gml:id="budynki.128242889.3">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:posList srsDimension="2">487183.305159 637747.226063 487181.296658 637741.121565 487179.156529 637741.840638 487180.732912 637746.057082 487181.175145 637747.224863 487181.401810 637747.828600 487183.305159 637747.226063 </gml:posList>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+            </gml:surfaceMember>
+          </gml:MultiSurface>
+        </ms:GEOMETRIA>
+        <ms:gid>128242889</ms:gid>
+        <ms:SERWIS_RCN></ms:SERWIS_RCN>
+        <ms:TERYT>1465</ms:TERYT>
+        <ms:TRAN_PRZESTRZEN_NAZW>PL.PZGiK.5346.RCN</ms:TRAN_PRZESTRZEN_NAZW>
+        <ms:TRAN_LOKALNY_ID_IIP>849afaee-f325-49ea-b217-63dae6ff6bb6</ms:TRAN_LOKALNY_ID_IIP>
+        <ms:TRAN_WERSJA_ID gml:id="budynki.128242889.TRAN_WERSJA_ID"><gml:timePosition>2026-07-15T08:41:32Z</gml:timePosition></ms:TRAN_WERSJA_ID>
+        <ms:TRAN_OZNACZENIE_TRANS>629759</ms:TRAN_OZNACZENIE_TRANS>
+        <ms:TRAN_RODZAJ_TRANS>wolnyRynek</ms:TRAN_RODZAJ_TRANS>
+        <ms:TRAN_RODZAJ_RYNKU>rynekWtorny</ms:TRAN_RODZAJ_RYNKU>
+        <ms:TRAN_SPRZEDAJACY>osobaFizyczna</ms:TRAN_SPRZEDAJACY>
+        <ms:TRAN_KUPUJACY>osobaFizyczna</ms:TRAN_KUPUJACY>
+        <ms:TRAN_CENA_BRUTTO>967000</ms:TRAN_CENA_BRUTTO>
+        <ms:TRAN_VAT></ms:TRAN_VAT>
+        <ms:DOK_OZNACZENIE>407/2026</ms:DOK_OZNACZENIE>
+        <ms:DOK_DATA gml:id="budynki.128242889.DOK_DATA"><gml:timePosition>2026-03-05</gml:timePosition></ms:DOK_DATA>
+        <ms:DOK_TWORCA>NOTARIUSZ ANONIMOWY</ms:DOK_TWORCA>
+        <ms:NIER_RODZAJ>nieruchomoscLokalowa</ms:NIER_RODZAJ>
+        <ms:NIER_PRAWO>wlasnoscLokaluWrazZPrawemZwiazanym</ms:NIER_PRAWO>
+        <ms:NIER_UDZIAL>1/1</ms:NIER_UDZIAL>
+        <ms:NIER_POW_GRUNTU></ms:NIER_POW_GRUNTU>
+        <ms:NIER_OPIS></ms:NIER_OPIS>
+        <ms:NIER_CENA_BRUTTO>967000</ms:NIER_CENA_BRUTTO>
+        <ms:NIER_VAT></ms:NIER_VAT>
+        <ms:BUD_ID_BUDYNKU>146510_8.0311.107_BUD</ms:BUD_ID_BUDYNKU>
+        <ms:BUD_RODZAJ>mieszkalny</ms:BUD_RODZAJ>
+        <ms:BUD_POW_UZYT></ms:BUD_POW_UZYT>
+        <ms:BUD_CENA_BRUTTO></ms:BUD_CENA_BRUTTO>
+        <ms:BUD_VAT></ms:BUD_VAT>
+        <ms:BUD_INFO></ms:BUD_INFO>
+        <ms:BUD_ADRES>MSC:Warszawa;UL:ulica Wojciecha Górskiego;NR_PORZ:1</ms:BUD_ADRES>
+      </ms:budynki>
+    </wfs:member>
+    <wfs:member>
+      <ms:budynki gml:id="budynki.52132878">
+        <gml:boundedBy>
+        	<gml:Envelope srsName="urn:ogc:def:crs:EPSG::2180">
+        		<gml:lowerCorner>487173.459530 637652.958916</gml:lowerCorner>
+        		<gml:upperCorner>487227.382566 637696.803674</gml:upperCorner>
+        	</gml:Envelope>
+        </gml:boundedBy>
+        <ms:GEOMETRIA>
+          <gml:MultiSurface gml:id="budynki.52132878.1" srsName="urn:ogc:def:crs:EPSG::2180">
+            <gml:surfaceMember>
+              <gml:Polygon gml:id="budynki.52132878.2">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:posList srsDimension="2">487211.009727 637686.181828 487216.836708 637683.900991 487227.382566 637679.769902 487216.922525 637652.958916 487204.124417 637657.732172 487188.946854 637663.611104 487173.459530 637669.498587 487175.211360 637673.550188 487176.597592 637673.051925 487183.992188 637692.057612 487182.576531 637692.576687 487184.133205 637696.803674 487187.109714 637695.591517 487189.760064 637694.518362 487206.389945 637687.999343 487211.009727 637686.181828 </gml:posList>
+                  </gml:LinearRing>
+                </gml:exterior>
+                <gml:interior>
+                  <gml:LinearRing>
+                    <gml:posList srsDimension="2">487209.649740 637682.559405 487208.429307 637679.283128 487204.146229 637680.981349 487204.528294 637681.780794 487204.271529 637681.897882 487203.377588 637681.392564 487202.153743 637683.426330 487201.347802 637682.848584 487196.588955 637684.699938 487196.391867 637684.805378 487196.245569 637684.939416 487196.150611 637685.122035 487196.126151 637685.322709 487196.151653 637685.522003 487196.246273 637685.689389 487194.773144 637686.300050 487193.554367 637683.083726 487194.036817 637682.810410 487194.113445 637682.688296 487194.220112 637682.205356 487193.187203 637679.563895 487193.523079 637679.414624 487193.832350 637679.026090 487193.899875 637678.574230 487193.727034 637678.109006 487192.858904 637676.002992 487192.720453 637675.696817 487192.370785 637675.346473 487192.087415 637675.224297 487191.586697 637675.198119 487189.316405 637669.390848 487190.699878 637668.792662 487191.081454 637669.212124 487191.602708 637669.257734 487196.354321 637667.506579 487196.364527 637667.876293 487196.557077 637668.330974 487196.945611 637668.640245 487197.147664 637668.714666 487197.647830 637668.720859 487197.894603 637668.604048 487198.091966 637668.508600 487200.367850 637667.635781 487200.981579 637667.408841 487201.352183 637667.068613 487201.600398 637666.641765 487201.692045 637666.339238 487201.648000 637665.830459 487201.535389 637665.373572 487201.352831 637664.918616 487206.150819 637663.036181 487206.776162 637664.678903 487206.580178 637664.824312 487206.342508 637665.270868 487206.330247 637665.551204 487206.532789 637666.005608 487208.108069 637670.182082 487207.922629 637670.347200 487207.643886 637670.754891 487207.517235 637671.238382 487207.502767 637671.438780 487207.585953 637671.916479 487207.828189 637672.359788 487208.500397 637674.251213 487209.514797 637674.773204 487211.273288 637673.994667 487213.823180 637680.874210 487209.649740 637682.559405 </gml:posList>
+                  </gml:LinearRing>
+                </gml:interior>
+              </gml:Polygon>
+            </gml:surfaceMember>
+          </gml:MultiSurface>
+        </ms:GEOMETRIA>
+        <ms:gid>52132878</ms:gid>
+        <ms:SERWIS_RCN></ms:SERWIS_RCN>
+        <ms:TERYT>1465</ms:TERYT>
+        <ms:TRAN_PRZESTRZEN_NAZW>PL.PZGiK.5346.RCN</ms:TRAN_PRZESTRZEN_NAZW>
+        <ms:TRAN_LOKALNY_ID_IIP>eaa059a7-91d7-4246-ab19-96ca4055a73a</ms:TRAN_LOKALNY_ID_IIP>
+        <ms:TRAN_WERSJA_ID gml:id="budynki.52132878.TRAN_WERSJA_ID"><gml:timePosition>2017-06-23T14:46:40Z</gml:timePosition></ms:TRAN_WERSJA_ID>
+        <ms:TRAN_OZNACZENIE_TRANS>220465</ms:TRAN_OZNACZENIE_TRANS>
+        <ms:TRAN_RODZAJ_TRANS>wolnyRynek</ms:TRAN_RODZAJ_TRANS>
+        <ms:TRAN_RODZAJ_RYNKU>rynekWtorny</ms:TRAN_RODZAJ_RYNKU>
+        <ms:TRAN_SPRZEDAJACY>osobaFizyczna</ms:TRAN_SPRZEDAJACY>
+        <ms:TRAN_KUPUJACY>osobaFizyczna</ms:TRAN_KUPUJACY>
+        <ms:TRAN_CENA_BRUTTO>610000</ms:TRAN_CENA_BRUTTO>
+        <ms:TRAN_VAT></ms:TRAN_VAT>
+        <ms:DOK_OZNACZENIE>9659/2016</ms:DOK_OZNACZENIE>
+        <ms:DOK_DATA gml:id="budynki.52132878.DOK_DATA"><gml:timePosition>2016-12-14</gml:timePosition></ms:DOK_DATA>
+        <ms:DOK_TWORCA>NOTARIUSZ ANONIMOWY</ms:DOK_TWORCA>
+        <ms:NIER_RODZAJ>nieruchomoscLokalowa</ms:NIER_RODZAJ>
+        <ms:NIER_PRAWO>wlasnoscLokaluWrazZPrawemZwiazanym</ms:NIER_PRAWO>
+        <ms:NIER_UDZIAL>1/1</ms:NIER_UDZIAL>
+        <ms:NIER_POW_GRUNTU></ms:NIER_POW_GRUNTU>
+        <ms:NIER_OPIS></ms:NIER_OPIS>
+        <ms:NIER_CENA_BRUTTO>610000</ms:NIER_CENA_BRUTTO>
+        <ms:NIER_VAT></ms:NIER_VAT>
+        <ms:BUD_ID_BUDYNKU>146510_8.0311.48.1_BUD</ms:BUD_ID_BUDYNKU>
+        <ms:BUD_RODZAJ>mieszkalny</ms:BUD_RODZAJ>
+        <ms:BUD_POW_UZYT></ms:BUD_POW_UZYT>
+        <ms:BUD_CENA_BRUTTO></ms:BUD_CENA_BRUTTO>
+        <ms:BUD_VAT></ms:BUD_VAT>
+        <ms:BUD_INFO></ms:BUD_INFO>
+        <ms:BUD_ADRES>MSC:Warszawa;UL:ulica Wojciecha Górskiego;NR_PORZ:3</ms:BUD_ADRES>
+      </ms:budynki>
+    </wfs:member>
+</wfs:FeatureCollection>

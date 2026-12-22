@@ -1,0 +1,22 @@
+{
+  "name": "wyceniarka-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API wyceniarki nieruchomości oparte o Rejestr Cen Nieruchomości (WFS GUGiK)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "ingest": "node src/ingest/cli.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "fast-xml-parser": "^5.12.1",
+    "pg": "^8.23.1"
+  }
+}

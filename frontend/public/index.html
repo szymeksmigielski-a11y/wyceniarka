@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wyceniarka – wycena nieruchomości na podstawie cen transakcyjnych</title>
+  <meta name="description" content="Orientacyjna wycena mieszkania, domu lub działki na podstawie rzeczywistych cen transakcyjnych z Rejestru Cen Nieruchomości.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b64be'/%3E%3Cpath d='M7 16 16 8l9 8v9h-6v-6h-6v6H7z' fill='%23fff'/%3E%3C/svg%3E">
+
+  <!-- Leaflet 1.9.4 (mapa) i Chart.js 4.4.1 (wykres) z CDN, wersje przypięte -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js" defer></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Przejdź do wyników</a>
+
+  <div class="app">
+    <main class="panel" id="panel">
+      <header class="app-header">
+        <h1>Wyceniarka</h1>
+        <p class="tagline">Orientacyjna wartość nieruchomości na podstawie rzeczywistych cen transakcyjnych z&nbsp;Rejestru Cen Nieruchomości.</p>
+      </header>
+
+      <form id="valuation-form" class="form" novalidate>
+        <div class="field">
+          <label for="address" id="address-label">Adres</label>
+          <div class="combobox">
+            <input id="address" name="address" type="text" role="combobox"
+                   aria-autocomplete="list" aria-expanded="false" aria-controls="address-suggestions"
+                   aria-describedby="address-hint" autocomplete="off" spellcheck="false"
+                   placeholder="np. ul. Marszałkowska 10, Warszawa">
+            <ul id="address-suggestions" class="suggestions" role="listbox" aria-labelledby="address-label" hidden></ul>
+          </div>
+          <p id="address-hint" class="hint">Wpisz adres i wybierz go z listy, kliknij punkt na mapie albo zaznacz na niej obszar.</p>
+          <p id="point-info" class="point-info" hidden></p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Rodzaj nieruchomości</legend>
+          <div class="segmented">
+            <label><input type="radio" name="type" value="lokal" checked><span>Lokal</span></label>
+            <label><input type="radio" name="type" value="budynek"><span>Dom / budynek</span></label>
+            <label><input type="radio" name="type" value="dzialka"><span>Działka</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="area" id="area-label">Powierzchnia użytkowa lokalu (m²) <span class="optional">– opcjonalnie</span></label>
+          <input id="area" name="area" type="text" inputmode="decimal" autocomplete="off"
+                 placeholder="np. 55" aria-describedby="area-hint">
+          <p id="area-hint" class="hint">Podaj, aby zobaczyć szacowaną wartość. Porównamy transakcje o zbliżonej powierzchni (±50%).</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field" id="radius-field">
+            <label for="radius">Promień</label>
+            <select id="radius" name="radius">
+              <option value="500">500 m</option>
+              <option value="1000" selected>1 km</option>
+              <option value="2000">2 km</option>
+              <option value="3000">3 km</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="years">Okres</label>
+            <select id="years" name="years">
+              <option value="1">ostatni rok</option>
+              <option value="2">ostatnie 2 lata</option>
+              <option value="3" selected>ostatnie 3 lata</option>
+              <option value="5">ostatnie 5 lat</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset class="field" id="market-field">
+          <legend>Rynek</legend>
+          <div class="segmented">
+            <label><input type="radio" name="market" value="" checked><span>Wszystkie</span></label>
+            <label><input type="radio" name="market" value="pierwotny"><span>Pierwotny</span></label>
+            <label><input type="radio" name="market" value="wtorny"><span>Wtórny</span></label>
+          </div>
+        </fieldset>
+
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+
+        <button type="submit" id="submit-btn" class="btn-primary">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="btn-label">Wyceń</span>
+        </button>
+      </form>
+
+      <section id="results" class="results" tabindex="-1" aria-label="Wyniki wyceny">
+        <p class="placeholder">Zaznacz obszar na mapie albo wybierz punkt (adres lub kliknięcie na mapie) i kliknij „Wyceń”, aby zobaczyć ceny transakcyjne. Działa w całej Polsce – brakujące dane pobiorą się same.</p>
+      </section>
+
+      <p id="sr-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+      <footer class="app-footer">
+        <p id="coverage-info">Sprawdzam, jakie dane są w bazie…</p>
+        <p class="source-note">Źródło: Rejestr Cen Nieruchomości, GUGiK (dane otwarte). Wynik ma charakter orientacyjny i nie jest operatem szacunkowym.</p>
+      </footer>
+    </main>
+
+    <div class="map-wrap">
+      <div id="map" role="region" aria-label="Mapa. Kliknij, aby ustawić punkt wyceny."></div>
+      <div class="map-top">
+        <div id="map-hint" class="map-hint" aria-hidden="true"></div>
+        <button type="button" id="draw-btn" class="btn-map" aria-pressed="false">Zaznacz obszar</button>
+      </div>
+      <div id="map-legend" class="map-legend" hidden>
+        <span class="legend-title">Cena za m² na tle okolicy</span>
+        <span class="legend-item"><span class="dot dot-low" aria-hidden="true"></span>poniżej P25</span>
+        <span class="legend-item"><span class="dot dot-mid" aria-hidden="true"></span>P25–P75</span>
+        <span class="legend-item"><span class="dot dot-high" aria-hidden="true"></span>powyżej P75</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

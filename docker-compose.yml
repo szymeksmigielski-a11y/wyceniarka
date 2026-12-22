@@ -1,0 +1,45 @@
+name: wyceniarka
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-rcn}
+      POSTGRES_USER: ${POSTGRES_USER:-rcn}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rcn_dev_password}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-rcn}:${POSTGRES_PASSWORD:-rcn_dev_password}@db:5432/${POSTGRES_DB:-rcn}
+      PORT: 3000
+      RCN_WFS_URL: ${RCN_WFS_URL:-}
+      RCN_MAX_AGE_DAYS: ${RCN_MAX_AGE_DAYS:-30}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${BACKEND_PORT:-3000}:3000"
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+
+volumes:
+  db-data:
